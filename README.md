@@ -87,6 +87,10 @@ pip install pandas numpy matplotlib seaborn scikit-learn folium streamlit
 streamlit run app.py
 ```
 
+### Dashboard Preview
+
+![Whale Migration Dashboard](outputs/figures/dashboard_screenshot.png)
+
 ## Important Note
 The dataset contains observation records. Observation counts and heatmaps represent recorded observations and may be influenced by survey effort.
 
