@@ -1,5 +1,11 @@
 # Whale Migration & Marine Biodiversity
 
+## Project Development
+
+This project was originally undertaken as an academic group project. I independently developed the implementation from scratch, including data preprocessing, exploratory data analysis, statistical inference, machine learning models, geospatial and seasonal analysis, and the interactive Streamlit dashboard.
+
+I continued improving the project independently out of personal interest, extending it beyond the original academic requirements.
+
 ## Project Overview
 This project analyzes whale observation data to explore the geographical distribution, seasonal patterns, and biodiversity of Humpback and Sperm Whales.
 
