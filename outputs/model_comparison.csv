@@ -1,0 +1,5 @@
+Model,Metric,Score
+Linear Regression,R2 Score,0.4050754611681362
+Logistic Regression (Random Split),Accuracy,0.8982204183577895
+Logistic Regression (Temporal Split),Accuracy,0.7227217383160064
+KNN,Accuracy,0.9847018420231033

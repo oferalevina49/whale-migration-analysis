@@ -2,3 +2,19 @@
 __pycache__/
 *.pyc
 data/raw/
+
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Environment variables
+.env

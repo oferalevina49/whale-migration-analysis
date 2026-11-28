@@ -3,6 +3,7 @@ import matplotlib.pyplot as plt
 
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score    
 
 # Load dataset
 whales = pd.read_csv("data/processed/whales_clean.csv")
@@ -83,6 +84,15 @@ model = KMeans(
 )
 
 clusters = model.fit_predict(X_scaled)
+
+# silhouette score
+
+score = silhouette_score(
+    X_scaled,
+    clusters
+)
+
+print("Silhouette Score:", score)
 
 # Add cluster labels
 data = data.copy()
